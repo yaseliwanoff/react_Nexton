@@ -1,0 +1,102 @@
+.hero {
+  position: relative;
+}
+
+.profile__menu {
+  width: 100%;
+  max-width: 400px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, 100%);
+  background-color: var(--background-color-white);
+  border-radius: 20px;
+  padding: 20px;
+  margin-inline: 20px;
+  z-index: 999;
+  opacity: 0;
+  animation: slideUpFadeIn 0.2s linear forwards;
+}
+
+.profile__menu h2 {
+  font-weight: 600;
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.profile__menu p {
+  max-width: 160px;
+  font-size: 14px;
+  opacity: 0.6;
+  margin-bottom: 15px;
+}
+
+@keyframes slideUpFadeIn {
+  to {
+    transform: translate(-50%, -50%);
+    opacity: 1;
+  }
+}
+
+.background {
+  background-color: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 998;
+  display: none;
+}
+
+.background.block {
+  display: block;
+}
+
+.background.hidden {
+  display: none;
+}
+
+.no-scroll {
+  overflow: hidden;
+}
+
+.profile__menu--buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile__menu--buttons .register {
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-block: 15px;
+  background-color: var(--background-color-black);
+  border-radius: 12px;
+  color: var(--text-color-white);
+  transition: var(--animation-fast);
+}
+
+.profile__menu--buttons .register:hover {
+  opacity: 0.9;
+}
+
+.profile__menu--buttons .login {
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-block: 15px;
+  background-color: #f0f0f0;
+  border-radius: 12px;
+  color: var(--text-color-black);
+  transition: var(--animation-fast);
+}
+
+.profile__menu--buttons .login:hover {
+  opacity: 0.6;
+}

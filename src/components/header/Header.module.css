@@ -1,0 +1,91 @@
+.header {
+  padding-block: 24px;
+  background-color: var(--background-color-white);
+  color: var(--text-color-black);
+  font-family: "Poppins";
+  font-weight: 400;
+  border: 1px solid var(--border-color-gray);
+}
+
+a {
+  text-decoration: none;
+}
+
+.header__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 119px;
+  height: 46px;
+  display: block;
+}
+
+.header__search {
+  width: 100%;
+  max-width: 400px;
+  background-color: var(--background-color-gray);
+  font-size: 14px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 24px;
+}
+
+.header__search .header__search--icon, .header__search--input {
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+
+.header__search--icon {
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+  transition: var(--animation-fast);
+}
+
+.header__search--icon:hover {
+  opacity: 0.6;
+}
+
+.header__search--input::placeholder {
+  color: var(--text-color-gray);
+}
+
+.header__buttons {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.header__buttons--profile {
+  cursor: pointer;
+  padding-inline: 20px;
+  padding-block: 10px;
+  z-index: 999;
+}
+
+.header__buttons--cart {
+  position: relative;
+}
+
+.cart__count {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  font-weight: 500;
+  height: 16px;
+  font-size: 12px;
+  border-radius: 999px;
+  text-decoration: none;
+  background-color: var(--background-color-cyan);
+  color: var(--text-color-white);
+}
