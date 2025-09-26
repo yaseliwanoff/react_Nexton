@@ -1,0 +1,19 @@
+.advantages__wrapper {
+  margin-top: 52px;
+  margin-bottom: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  border: 1px solid var(--border-color-gray);
+  border-radius: 16px;
+}
+
+.advantages__wrapper--block {
+  padding: 24px 40px;
+}
+
+.advantages__wrapper--block:not(:last-child) {
+  padding-block: 2px;
+  border-right: 1px solid var(--border-color-gray);
+}

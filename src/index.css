@@ -1,0 +1,15 @@
+@import url("./css/vars.css");
+@import url("./css/fonts.css");
+@import url("./css/reset.css");
+@import url("./css/container.css");
+
+@import "tailwindcss";
+
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
