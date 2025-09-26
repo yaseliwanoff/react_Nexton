@@ -1,0 +1,16 @@
+:root {
+  --background-color-white: #FFFFFF;
+  --background-color-black: #111827;
+  --background-color-gray: #F8F8F8;
+  --background-color-cyan: #2aa1b1;
+
+  --text-color-white: #FFFFFF;
+  --text-color-black: #111827;
+  --text-color-gray: #4B5563;
+
+  --border-color-gray: #E5E7EB;
+
+  --animation-fast: 0.2s ease;
+  --animation-medium: 0.4s linear;
+  --animation-slowed: 0.7s ease-in-out;
+}
